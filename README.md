@@ -306,7 +306,6 @@ Searches Anypoint Exchange for assets in the organization.
 │   ├── logo.png          # project mark, used in this README
 │   └── og-image.png      # social preview card
 ├── server.json           # MCP registry manifest
-├── PRICING.md            # positioning notes
 └── .env.example
 ```
 
